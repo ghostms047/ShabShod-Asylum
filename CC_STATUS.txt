@@ -1,0 +1,50 @@
+PROJECT: ShabShod-Asylum
+LANGUAGE: Persian
+STATUS: INITIALIZED
+
+PURPOSE:
+This file is the handoff point for AI agents continuing the project.
+
+CURRENT STATE:
+- GitHub repository created.
+- README and design documentation initialized.
+- No final game engine implementation exists yet.
+- Repository architecture is intentionally modular.
+
+NON-NEGOTIABLE RULES:
+- Game is fully Persian and RTL-aware.
+- Visual style is Low Poly.
+- Setting must clearly be a psychiatric hospital.
+- Every important asset, object, patient and system is independently designed.
+- Patients are the main AI gameplay system.
+- Patient danger is inferred from behavioral signs and evidence.
+- The second human is NOT a patient and must never receive a patient danger label.
+- Exactly two main Safe Rooms exist on opposite sides of the map.
+- Saving is ONLY possible inside Safe Rooms.
+- Healing is available inside Safe Rooms.
+- Safe Room weapon contains exactly one bullet.
+- Weapon is loud and attracts attention.
+- Low-risk patients fear the weapon; high-risk patients do not.
+- Patient memory is variable.
+- Player can temporarily imitate patient behavior.
+- Scanners can expose the player as a normal human through an audible beep.
+
+NEXT PRIORITIES:
+1. Select/confirm engine and create actual project.
+2. Implement player movement and interaction framework.
+3. Build modular hospital blockout.
+4. Implement patient AI state machine.
+5. Implement patient memory and suspicion.
+6. Implement observation/evidence system.
+7. Implement danger-level labeling.
+8. Implement Scanner.
+9. Implement Safe Rooms, Save, Healing and one-shot weapon.
+10. Implement second human AI.
+11. Add Persian UI/localization.
+12. Add audio and final Low Poly assets.
+13. Test, optimize and package.
+
+AI HANDOFF RULE:
+Every AI that works on this repository must update this file after meaningful work with CURRENT TASK, COMPLETED, IN PROGRESS, BLOCKERS, NEXT STEP and LAST COMMIT.
+Do not rewrite the game concept without explicit instruction.
+Do not replace modular systems with a monolithic script.
